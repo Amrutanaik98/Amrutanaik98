@@ -19,7 +19,7 @@
 ## 💡 About Me
 
 🤖 **AI Data Engineer** @ *Humanitarians AI* (Jul 2026 – Present)
-💼 **3 years as a Data Engineer** at *Amdocs* (client: AT&T)
+💼 **3+ years as a Data Engineer** at *Amdocs* (client: AT&T)
 🎓 **M.S. in Information Systems** @ *Northeastern University*
 🏅 **Microsoft Certified: Fabric Data Engineer Associate**
 🌐 I build scalable data pipelines and cloud data platforms, and I'm working with LLMs, RAG systems, and vector databases.
