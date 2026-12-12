@@ -19,9 +19,9 @@
 ## 💡 About Me
 
 🤖 **AI Data Engineer** @ *Humanitarians AI* (Jul 2026 – Present)
-💼 **3+ years as a Data Engineer** at *Amdocs* (client: AT&T)
+💼 **3 years as a Data Engineer** at *Amdocs* (client: AT&T)
 🎓 **M.S. in Information Systems** @ *Northeastern University*
-🏅 **Microsoft Certified: Fabric Data Engineer Associate**
+🏅 **[Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/users/amrutanaik-5977/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
 🌐 I build scalable data pipelines and cloud data platforms, and I'm working with LLMs, RAG systems, and vector databases.
 
 ---
@@ -46,8 +46,7 @@
 
 ## 🏅 Certifications
 
-<!-- TODO: replace the link with your Microsoft Learn credential URL -->
-<a href="https://learn.microsoft.com/en-us/users/YOUR-PROFILE/credentials/YOUR-CREDENTIAL-ID">
+<a href="https://learn.microsoft.com/en-us/users/amrutanaik-5977/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab">
   <img src="https://img.shields.io/badge/Microsoft%20Certified-Fabric%20Data%20Engineer%20Associate%20(DP--700)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Certified: Fabric Data Engineer Associate"/>
 </a>
 
