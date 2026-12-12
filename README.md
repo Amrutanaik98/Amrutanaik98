@@ -29,13 +29,18 @@
 ## 💼 Experience
 
 ### 🤖 AI Data Engineer — Humanitarians AI · Boston, MA · Jul 2026 – Present
-<!-- TODO: replace these two lines with what you actually built: tools, data volume, outcome -->
-- Building data pipelines that feed AI and LLM applications for a Boston nonprofit.
-- [What you built] using [tools], which [result, with a number if you have one].
+- **Stack:** Python · Airflow · DuckDB · FastAPI · Pydantic · LangGraph · LangChain
+- Built a Python runway-risk scoring pipeline (ingest → validate → score) that turns funding signals on private AI vendors into 5 sourced risk metrics, with every metric traced to its source and a human review gate before any verdict.
+- Set up the data platform on Airflow, DuckDB and FastAPI: scheduled pipeline runs, persistent run history, and an API serving the processed data.
+- Built a Pydantic validation workflow that turns unstructured sources into schema-checked, de-duplicated records.
+- Now extending the scorer into an agentic pipeline: a LangGraph research agent plus LangChain-based LLM extraction.
 
-### 🛠️ Data Engineer — Amdocs (client: AT&T) · Feb 2021 – Dec 2023
-- Built Spark/PySpark ETL pipelines and star schema data models on AT&T's ECOMP platform.
-- Built a Python/SQL data quality validation framework.
+### 🛠️ Data Engineer — Amdocs (client: AT&T) · Pune, India · Feb 2021 – Dec 2023
+*Data Engineer (Jul 2022 – Dec 2023) · Junior Data Engineer (Feb 2021 – Jul 2022)*
+- Built PySpark and SQL ETL pipelines ingesting network inventory data from 15+ multi-vendor systems, 50K+ records a day with full lineage tracking.
+- Tuned 20+ Spark batch jobs (partition pruning, broadcast joins, caching), cutting runtimes by 45%.
+- Built a Python/SQL data quality framework with 50+ validation rules, automating 80% of manual QA.
+- Automated releases with Jenkins CI/CD and test gates across dev, QA and prod, cutting deployment failures by 40%.
 
 ---
 
@@ -87,11 +92,12 @@
 |---|---|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25050?style=flat&logo=apache-spark&logoColor=white) |
 | **Big Data & Streaming** | ![Spark](https://img.shields.io/badge/Spark-E25050?style=flat&logo=apache-spark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-EB6E20?style=flat&logo=databricks&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white) |
-| **Warehousing & Lakehouse** | ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat&logo=microsoft&logoColor=white) |
+| **Warehousing & Lakehouse** | ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat&logo=microsoft&logoColor=white) |
 | **Cloud** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white) |
 | **Orchestration & IaC** | ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apache-airflow&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) |
 | **BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=power-bi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) |
-| **LLMs & AI** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD700?style=flat&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat&logo=pinecone&logoColor=white) |
+| **APIs & Validation** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white) |
+| **LLMs & AI** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD700?style=flat&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat&logo=pinecone&logoColor=white) |
 
 </div>
 
