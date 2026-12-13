@@ -54,6 +54,12 @@
 
 ## 📂 Featured Projects
 
+### 🎬 [Short-Video Watch-Time Prediction & Ranking System](https://github.com/Amrutanaik98/watchtime-ranking) — 🚧 *in progress*
+- **Stack (so far):** Python · DuckDB · pytest · GitHub Actions · Docker · Kafka (Redpanda) · Redis · MLflow
+- **Planned:** PySpark · Delta Lake · dbt · Feast · LightGBM · PyTorch two-tower retrieval · FAISS · FastAPI · Airflow · Evidently · Grafana
+- Building a TikTok-style feed ranker on **2.6M+ real interactions** from Kuaishou (KuaiRand): predicts how much of a video a user will watch, then ranks a personalized top 20.
+- Week 1: data profiling found **exposure bias**. Recommended videos get a 0.32 average watch ratio vs **0.13** for randomly shown ones, so models are evaluated on the random-exposure set for a fair test.
+
 ### 🌍 [Climate Intelligence Platform for Extreme Weather Prediction](https://github.com/Amrutanaik98/Climate-Intelligence-Platform-for-Extreme-Weather-Prediction)
 - **Stack:** Python · Kafka · Spark Structured Streaming · Airflow · FastAPI · Streamlit · XGBoost · PyTorch · GCP · PostgreSQL
 - Real-time weather ingestion from 80+ cities into a Kafka → Spark → medallion data lake → PostgreSQL star schema pipeline, with XGBoost/LSTM models predicting extreme weather events and an LLM layer for natural-language insights.
