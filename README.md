@@ -1,7 +1,7 @@
-<h1 style="font-size: 3em; margin-bottom: 0;">🌸 Amruta Chandrakant Naik</h1>
+<h1 style="font-size: 3em; margin-bottom: 0;">Amruta Chandrakant Naik</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E69ACB&center=true&vCenter=true&width=480&lines=AI+Data+Engineer;Data+Engineer;Analytics+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E69ACB&center=true&vCenter=true&width=480&lines=AI+Data+Engineer;Data+Engineer;Analytics+Engineer" alt="AI Data Engineer | Data Engineer | Analytics Engineer" />
 </div>
 
 <div align="center">
@@ -16,26 +16,26 @@
   </a>
 </div>
 
-## 💡 About Me
+## About Me
 
-🤖 **AI Data Engineer** @ *Humanitarians AI* (Jul 2026 – Present)
-💼 **3 years as a Data Engineer** at *Amdocs* (client: AT&T)
-🎓 **M.S. in Information Systems** @ *Northeastern University*
-🏅 **[Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/users/amrutanaik-5977/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
-🌐 I build scalable data pipelines and cloud data platforms, and I'm working with LLMs, RAG systems, and vector databases.
+- **AI Data Engineer** @ *Humanitarians AI* (Jul 2026 – Present)
+- **3 years as a Data Engineer** at *Amdocs* (client: AT&T)
+- **M.S. in Information Systems** @ *Northeastern University*
+- **[Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/en-us/users/amrutanaik-5977/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
+- I build scalable data pipelines and cloud data platforms, and I'm working with LLMs, RAG systems, and vector databases.
 
 ---
 
-## 💼 Experience
+## Experience
 
-### 🤖 AI Data Engineer — Humanitarians AI · Boston, MA · Jul 2026 – Present
+### AI Data Engineer — Humanitarians AI · Boston, MA · Jul 2026 – Present
 - **Stack:** Python · Airflow · DuckDB · FastAPI · Pydantic · LangGraph · LangChain
 - Built a Python runway-risk scoring pipeline (ingest → validate → score) that turns funding signals on private AI vendors into 5 sourced risk metrics, with every metric traced to its source and a human review gate before any verdict.
 - Set up the data platform on Airflow, DuckDB and FastAPI: scheduled pipeline runs, persistent run history, and an API serving the processed data.
 - Built a Pydantic validation workflow that turns unstructured sources into schema-checked, de-duplicated records.
-- Now extending the scorer into an agentic pipeline: a LangGraph research agent plus LangChain-based LLM extraction.
+- Extended the scorer into an agentic pipeline: a LangGraph research agent that gathers vendor funding signals, plus LangChain-based LLM extraction that feeds them into the validated scoring flow.
 
-### 🛠️ Data Engineer — Amdocs (client: AT&T) · Pune, India · Feb 2021 – Dec 2023
+### Data Engineer — Amdocs (client: AT&T) · Pune, India · Feb 2021 – Dec 2023
 *Data Engineer (Jul 2022 – Dec 2023) · Junior Data Engineer (Feb 2021 – Jul 2022)*
 - Built PySpark and SQL ETL pipelines ingesting network inventory data from 15+ multi-vendor systems, 50K+ records a day with full lineage tracking.
 - Tuned 20+ Spark batch jobs (partition pruning, broadcast joins, caching), cutting runtimes by 45%.
@@ -44,35 +44,27 @@
 
 ---
 
-## 🏅 Certifications
+## Featured Projects
 
-<a href="https://learn.microsoft.com/en-us/users/amrutanaik-5977/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab">
-  <img src="https://img.shields.io/badge/Microsoft%20Certified-Fabric%20Data%20Engineer%20Associate%20(DP--700)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Certified: Fabric Data Engineer Associate"/>
-</a>
-
----
-
-## 📂 Featured Projects
-
-### 🎬 [Short-Video Watch-Time Prediction & Ranking System](https://github.com/Amrutanaik98/watchtime-ranking) — 🚧 *in progress*
+### [Short-Video Watch-Time Prediction & Ranking System](https://github.com/Amrutanaik98/watchtime-ranking) — *in progress*
 - **Stack (so far):** Python · DuckDB · pytest · GitHub Actions · Docker · Kafka (Redpanda) · Redis · MLflow
 - **Planned:** PySpark · Delta Lake · dbt · Feast · LightGBM · PyTorch two-tower retrieval · FAISS · FastAPI · Airflow · Evidently · Grafana
 - Building a TikTok-style feed ranker on **2.6M+ real interactions** from Kuaishou (KuaiRand): predicts how much of a video a user will watch, then ranks a personalized top 20.
 - Week 1: data profiling found **exposure bias**. Recommended videos get a 0.32 average watch ratio vs **0.13** for randomly shown ones, so models are evaluated on the random-exposure set for a fair test.
 
-### 🌍 [Climate Intelligence Platform for Extreme Weather Prediction](https://github.com/Amrutanaik98/Climate-Intelligence-Platform-for-Extreme-Weather-Prediction)
+### [Climate Intelligence Platform for Extreme Weather Prediction](https://github.com/Amrutanaik98/Climate-Intelligence-Platform-for-Extreme-Weather-Prediction)
 - **Stack:** Python · Kafka · Spark Structured Streaming · Airflow · FastAPI · Streamlit · XGBoost · PyTorch · GCP · PostgreSQL
 - Real-time weather ingestion from 80+ cities into a Kafka → Spark → medallion data lake → PostgreSQL star schema pipeline, with XGBoost/LSTM models predicting extreme weather events and an LLM layer for natural-language insights.
 
-### 🤖 [RAG Document Intelligence System](https://github.com/Amrutanaik98/RAG-Document-Intelligence-System)
+### [RAG Document Intelligence System](https://github.com/Amrutanaik98/RAG-Document-Intelligence-System)
 - **Stack:** Python · FastAPI · Streamlit · LangChain · Sentence Transformers · HuggingFace LLMs · Pinecone · Databricks
 - End-to-end retrieval-augmented generation system: document ingestion and chunking, vector embeddings into Pinecone, hybrid semantic/keyword search, and context-aware LLM responses served through a FastAPI backend and Streamlit UI.
 
-### 🛫 [Flight Data Analytics Pipeline](https://github.com/Amrutanaik98/Flight_Data_Analysis)
+### [Flight Data Analytics Pipeline](https://github.com/Amrutanaik98/Flight_Data_Analysis)
 - **Stack:** Python · PySpark · Airflow · Terraform · AWS (S3, EC2, DynamoDB, Lambda, Glue) · Streamlit
 - Airflow-orchestrated pipeline ingesting flight data via API, streaming through Lambda/SQS, batch-processing with Glue, and serving delay-prediction models (XGBoost, Random Forest) through a REST API and Streamlit dashboard.
 
-### 🍽️ [Food Inspection – Dallas & Chicago](https://github.com/Amrutanaik98/Food_Inspection-Dallas_Chicago_BusinessIntelligence)
+### [Food Inspection – Dallas & Chicago](https://github.com/Amrutanaik98/Food_Inspection-Dallas_Chicago_BusinessIntelligence)
 - **Stack:** Azure Data Factory · Databricks (PySpark) · Snowflake · Power BI · SQL
 - End-to-end ELT pipeline with medallion architecture, transforming multi-city food inspection data in Databricks and Snowflake, surfaced through interactive Power BI dashboards with automated data-quality checks.
 
@@ -89,7 +81,7 @@
 
 ---
 
-## 🛠️ Core Stack
+## Core Stack
 
 <div align="center">
 
@@ -104,10 +96,4 @@
 | **APIs & Validation** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white) |
 | **LLMs & AI** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD700?style=flat&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat&logo=pinecone&logoColor=white) |
 
-</div>
-
----
-
-<div align="center">
-  <img alt="GitHub Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Amrutanaik98&show_icons=true&count_private=true&theme=rose_pine&hide_border=true" />
 </div>
