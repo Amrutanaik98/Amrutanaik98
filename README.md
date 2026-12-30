@@ -36,7 +36,7 @@
 - Extended the scorer into an agentic pipeline: a LangGraph research agent that gathers vendor funding signals, plus LangChain-based LLM extraction that feeds them into the validated scoring flow.
 
 ### Software Test Engineer  — Amdocs (client: AT&T) · Pune, India · Feb 2021 – Dec 2023
-*Data Engineer (Jul 2022 – Dec 2023) · Junior Data Engineer (Feb 2021 – Jul 2022)*
+* Software Test Engineer (Jul 2022 – Dec 2023) · Functional Test Engineer (Feb 2021 – Jul 2022)*
 - Built PySpark and SQL ETL pipelines ingesting network inventory data from 15+ multi-vendor systems, 50K+ records a day with full lineage tracking.
 - Tuned 20+ Spark batch jobs (partition pruning, broadcast joins, caching), cutting runtimes by 45%.
 - Built a Python/SQL data quality framework with 50+ validation rules, automating 80% of manual QA.
